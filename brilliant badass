@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Enter If You Dare</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Courier New', monospace;
+      background: radial-gradient(circle at center, #000000 70%, #0d47a1 100%);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #00ffff;
+    }
+    .login-box {
+      background-color: rgba(0, 0, 0, 0.8);
+      padding: 40px;
+      border: 2px solid #0d47a1;
+      border-radius: 10px;
+      box-shadow: 0 0 30px #0d47a1;
+      text-align: center;
+      width: 320px;
+      animation: flicker 2s infinite;
+    }
+    @keyframes flicker {
+      0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+        opacity: 1;
+      }
+      20%, 24%, 55% {
+        opacity: 0.4;
+      }
+    }
+    .login-box h1 {
+      color: #ff0000;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #ff0000;
+    }
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+      background-color: #111;
+      color: #00ffff;
+    }
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      background-color: #0d47a1;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+    .login-box button:hover {
+      background-color: #1565c0;
+      box-shadow: 0 0 20px #00ffff;
+    }
+  </style>
